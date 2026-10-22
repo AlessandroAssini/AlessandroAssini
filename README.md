@@ -1,60 +1,70 @@
+
 # Hi, I'm Alessandro Assini 👋
 
-Computer Science and Engineering student at **Politecnico di Milano**, interested in software engineering, artificial intelligence and computer systems.
+**MSc Computer Science and Engineering** @ Politecnico di Milano
 
-I enjoy understanding complex systems, designing reliable software architectures and exploring modern AI technologies.
+Interested in **Software Engineering**, **Artificial Intelligence**, and **Computer Systems**.
 
-## Tech
+[GitHub](https://github.com/AlessandroAssini) · [LinkedIn](https://www.linkedin.com/in/alessandroassini/) · [Email](mailto:alessandro.assini@hotmail.it)
 
-**Languages:** Python · Java · C · VHDL · JavaScript  
-**Technologies:** PyTorch · Hugging Face · LLVM · Git · REST APIs
+---
 
-## Projects
+## Tech Stack
+
+| | Technologies |
+|---|---|
+| **Languages** | Python · Java · C · C++ · VHDL · JavaScript |
+| **AI & ML** | PyTorch · Hugging Face · FAISS · RAG |
+| **Tools & Systems** | LLVM · Git · CMake · REST APIs |
+
+## Featured Projects
 
 ### 🧠 [PoliMillionaire](https://github.com/AlessandroAssini/polimillionaire-nlp)
-*Who wants to be a PoliMillionaire?*
+**AI & Natural Language Processing**
 
-NLP group project built around a quiz assistant powered by local open-weight LLMs, combining retrieval-augmented generation, semantic search, speech interaction and agentic AI techniques.
+LLM-powered quiz assistant combining retrieval-augmented generation, semantic search, speech interaction, and agentic AI.
 
-**Tech:** Python · PyTorch · Hugging Face · FAISS · RAG
+`Python` · `PyTorch` · `Hugging Face` · `FAISS`
 
 ### 🛡️ [ASPIS](https://github.com/AlessandroAssini/ASPIS)
-Testing and validation of **ASPIS — Automatic Software-based Protection and Integrity Suite**, an LLVM-based tool that transforms Intermediate Representation to improve resilience against Single-Event Upsets.
+**Compilers & Fault Tolerance**
 
-**Tech:** C++ · LLVM · CMake · Compiler Passes
+Testing and validation of LLVM-based compiler transformations designed to improve resilience against Single-Event Upsets.
+
+`C++` · `LLVM` · `CMake`
 
 ### 🎲 [MyShelfie](https://github.com/AlessandroAssini/Project-Ingegneria-del-Software-2023)
-Java client-server implementation of a multiplayer board game with MVC architecture, Socket/RMI communication, CLI and GUI interfaces, integrated chat and concurrent game sessions.
+**Software Engineering & Distributed Systems**
 
-**Tech:** Java · Maven · Socket/RMI · JavaFX
+Multiplayer Java board game featuring MVC architecture, Socket/RMI communication, CLI and GUI interfaces, and concurrent game sessions.
 
-### 🏥 [Clinical Trial Workflow](https://github.com/AlessandroAssini/ClinicalTrial)
-Collaborative workflow for defining and approving clinical trials across hospitals and ethics committees, modelled with BPMN and Petri Nets and partially automated with Camunda 8.
+`Java` · `JavaFX` · `Maven` · `Socket/RMI`
 
-**Tech:** BPMN · Camunda 8 · Zeebe · REST APIs · JavaScript
+---
 
-### 🔌 [Digital Hardware Design](https://github.com/AlessandroAssini/bitroute-vhdl)
-VHDL hardware module that decodes serialized commands, accesses an 8-bit value through a 16-bit memory address and routes the result to one of four output channels.
+## More Projects
 
-**Tech:** VHDL · Digital Logic
+| Project | Description | Technologies |
+|---|---|---|
+| 🏥 [Clinical Trial Workflow](https://github.com/AlessandroAssini/ClinicalTrial) | Clinical trial approval workflows across hospitals and ethics committees | BPMN · Camunda 8 · Zeebe |
+| 🔌 [Digital Hardware Design](https://github.com/AlessandroAssini/bitroute-vhdl) | VHDL command decoder and memory-to-channel routing module | VHDL · Digital Logic |
+| 🧹 [Data Quality](https://github.com/AlessandroAssini/milan-data-care) | Profiling and cleaning of Milan commercial activity data | Python · Data Cleaning |
 
-### 🧹 [Data Quality](https://github.com/AlessandroAssini/milan-data-care)
-Data profiling, assessment and cleaning pipeline for a dataset of commercial activities in Milan, focusing on missing values, inconsistencies and duplicate records.
+<details>
+<summary><b>Coursework Challenges</b></summary>
 
-**Tech:** Python · Data Profiling · Data Cleaning
+<br>
 
-## Coursework Challenges
+| Project | Description |
+|---|---|
+| ⏱️ [Performance Evaluation](https://github.com/AlessandroAssini/SystemPerformanceModels) | Performance modelling of computing systems, cloud architectures, caching, RAID and queueing networks |
+| 📡 [Internet of Things](https://github.com/AlessandroAssini/iot-challenges) | ESP32, MQTT, CoAP, LoRa simulations and Node-RED integrations |
 
-### ⏱️ [Performance Evaluation](https://github.com/AlessandroAssini/SystemPerformanceModels)
-Performance-modelling challenges covering computing systems, microservices, caching, RAID, hybrid-cloud infrastructures and queueing networks.
+</details>
 
-**Tech:** Python · JMT · Queueing Networks · Performance Modelling
+---
 
-### 📡 [Internet of Things](https://github.com/AlessandroAssini/iot-challenges)
-IoT challenges involving ESP32 nodes, CoAP, MQTT/MQTT-SN traffic analysis, LoRa simulations and Node-RED integrations.
-
-**Tech:** ESP32 · MQTT · CoAP · LoRa · Node-RED
-
-## Contact
+### Get in Touch
 
 [LinkedIn](https://www.linkedin.com/in/alessandroassini/) · [Email](mailto:alessandro.assini@hotmail.it)
+  
