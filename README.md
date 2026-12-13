@@ -37,10 +37,11 @@ Interested in **Software Engineering**, **Artificial Intelligence**, and **Compu
 
 <br>
 
-| Project | Description |
-|---|---|
-| ⏱️ [Performance Evaluation](https://github.com/AlessandroAssini/SystemPerformanceModels) | Performance modelling of computing systems, cloud architectures, caching, RAID and queueing networks |
-| 📡 [Internet of Things](https://github.com/AlessandroAssini/iot-challenges) | ESP32, MQTT, CoAP, LoRa simulations and Node-RED integrations |
+- ⏱️ **[Performance Evaluation](https://github.com/AlessandroAssini/SystemPerformanceModels)**  
+  Performance modelling of computing systems, cloud architectures, caching, RAID and queueing networks.
+
+- 📡 **[Internet of Things](https://github.com/AlessandroAssini/iot-challenges)**  
+  ESP32, MQTT, CoAP, LoRa simulations and Node-RED integrations.
 
 </details>
 
