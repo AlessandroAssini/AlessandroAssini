@@ -2,7 +2,7 @@
 
 **MSc Computer Science and Engineering** @ Politecnico di Milano
 
-Interested in **Software Engineering**, **Artificial Intelligence**, and **Computer Systems**.
+Interested in **Software Engineering**, **AI & NLP**, **Data Engineering**, and **Computer Systems**.
 
 ---
 
