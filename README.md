@@ -32,18 +32,15 @@ Interested in **Software Engineering**, **Artificial Intelligence**, and **Compu
   Profiling and cleaning of Milan commercial activity data.  
   **Technologies:** `Python` · `Data Cleaning`
 
-<details>
-<summary><b>Coursework Challenges</b></summary>
+## Coursework Challenges
 
-<br>
+- ⏱️ **[Performance Evaluation](https://github.com/AlessandroAssini/SystemPerformanceModels)** · *Performance Modeling & Computer Systems*  
+  Performance modeling of computing systems, including cloud architectures, caching, RAID, and queueing networks.  
+  **Technologies:** `Cloud architectures` · `Caching` · `RAID` · `Queueing networks`
 
-- ⏱️ **[Performance Evaluation](https://github.com/AlessandroAssini/SystemPerformanceModels)**  
-  Performance modelling of computing systems, cloud architectures, caching, RAID and queueing networks.
-
-- 📡 **[Internet of Things](https://github.com/AlessandroAssini/iot-challenges)**  
-  ESP32, MQTT, CoAP, LoRa simulations and Node-RED integrations.
-
-</details>
+- 📡 **[Internet of Things](https://github.com/AlessandroAssini/iot-challenges)** · *IoT & Embedded Systems*  
+  IoT challenges featuring ESP32 and LoRa simulations, with Node-RED integrations.  
+  **Technologies:** `MQTT` · `CoAP` · `LoRa` · `Node-RED`
 
 ---
 
